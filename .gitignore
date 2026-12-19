@@ -1,0 +1,13 @@
+/build*/
+/dist/
+/gui*/
+/logs/
+/analysis/
+/graft/
+**/graft/
+__pycache__/
+*.pyc
+*.log
+*.core
+core
+settings.cfg
